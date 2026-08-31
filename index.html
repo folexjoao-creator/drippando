@@ -1,39 +1,38 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Drippando — Moda de luxo, do seu jeito</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        /* ========== RESET ========== */
+        /* =====================================================
+           RESET
+        ===================================================== */
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
-
         html {
             scroll-behavior: smooth;
         }
-
         body {
             font-family: "Inter", Arial, sans-serif;
             background: #f5f5f3;
             color: #111;
             overflow-x: hidden;
         }
-
         button,
         a {
             font-family: inherit;
         }
 
-        /* ========== HEADER ========== */
+        /* =====================================================
+           HEADER
+        ===================================================== */
         header {
             height: 82px;
             width: 100%;
@@ -44,13 +43,11 @@
             position: relative;
             z-index: 50;
         }
-
         .logo {
             font-size: 25px;
             font-weight: 700;
             letter-spacing: -1.4px;
         }
-
         .nav {
             position: absolute;
             left: 50%;
@@ -60,7 +57,6 @@
             align-items: center;
             gap: 38px;
         }
-
         .nav a {
             text-decoration: none;
             color: #242424;
@@ -68,11 +64,9 @@
             font-weight: 500;
             transition: opacity .2s ease;
         }
-
         .nav a:hover {
             opacity: .45;
         }
-
         .header-button {
             border: none;
             background: #111;
@@ -84,13 +78,14 @@
             cursor: pointer;
             transition: .25s ease;
         }
-
         .header-button:hover {
             transform: translateY(-2px);
             background: #2b2b2b;
         }
 
-        /* ========== HERO ========== */
+        /* =====================================================
+           HERO
+        ===================================================== */
         .hero {
             position: relative;
             min-height: auto;
@@ -99,7 +94,9 @@
             flex-direction: column;
         }
 
-        /* ========== IMAGEM HERO ========== */
+        /* =====================================================
+           IMAGEM HERO
+        ===================================================== */
         .visual {
             position: relative;
             width: calc(100% + 84px);
@@ -113,11 +110,9 @@
             user-select: none;
             -webkit-user-select: none;
         }
-
         .visual:active {
             cursor: grabbing;
         }
-
         .house-image {
             width: 100%;
             height: 100%;
@@ -130,12 +125,13 @@
             transition: transform 0.3s ease;
             display: none;
         }
-
         .house-image.active {
             display: block;
         }
 
-        /* ========== DOTS ========== */
+        /* =====================================================
+           DETALHES
+        ===================================================== */
         .dot {
             position: absolute;
             border-radius: 50%;
@@ -143,21 +139,18 @@
             opacity: .12;
             z-index: 2;
         }
-
         .dot-1 {
             width: 5px;
             height: 5px;
             left: 22%;
             top: 53%;
         }
-
         .dot-2 {
             width: 4px;
             height: 4px;
             right: 19%;
             top: 43%;
         }
-
         .dot-3 {
             width: 6px;
             height: 6px;
@@ -175,45 +168,41 @@
             z-index: 10;
             align-items: center;
         }
-
         .slide-dots span {
             width: 10px;
             height: 10px;
             border-radius: 50%;
-            background: rgba(255, 255, 255, 0.5);
+            background: rgba(255,255,255,0.5);
             cursor: pointer;
             transition: all 0.3s ease;
-            border: 1px solid rgba(255, 255, 255, 0.3);
+            border: 1px solid rgba(255,255,255,0.3);
         }
-
         .slide-dots span.active {
             background: #668f4b;
             width: 30px;
             border-radius: 5px;
             border-color: #668f4b;
         }
-
         .slide-dots span:hover {
-            background: rgba(255, 255, 255, 0.8);
+            background: rgba(255,255,255,0.8);
         }
 
-        /* ========== SEÇÃO DE PRODUTOS ========== */
+        /* =====================================================
+           SEÇÃO DE PRODUTOS
+        ===================================================== */
         .properties {
             padding: 110px 42px 130px;
             background: #f5f5f3;
         }
-
         .properties-header {
             display: flex;
             justify-content: space-between;
             align-items: flex-end;
             margin-bottom: 42px;
         }
-
         .properties-title {
             max-width: 600px;
         }
-
         .properties-label {
             display: block;
             margin-bottom: 15px;
@@ -223,19 +212,16 @@
             letter-spacing: 1.5px;
             text-transform: uppercase;
         }
-
         .properties-title h2 {
             font-size: clamp(42px, 5vw, 68px);
             line-height: .95;
             letter-spacing: -3.5px;
             font-weight: 600;
         }
-
         .properties-title h2 span {
             color: #888;
             font-weight: 400;
         }
-
         .view-all {
             display: inline-flex;
             align-items: center;
@@ -247,27 +233,29 @@
             padding-bottom: 5px;
             border-bottom: 1px solid #111;
         }
-
         .view-all span {
             font-size: 15px;
         }
 
-        /* ========== GRID DE PRODUTOS ========== */
+        /* =====================================================
+           GRID DE PRODUTOS
+        ===================================================== */
         .property-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 18px;
         }
 
-        /* ========== CARD DO PRODUTO ========== */
+        /* =====================================================
+           CARD DO PRODUTO
+        ===================================================== */
         .property {
             background: #fff;
-            border-radius: 0;
+            border-radius: 24px !important;
             overflow: hidden;
             cursor: pointer;
             transition: transform .3s ease, box-shadow .3s ease;
         }
-
         .property:hover {
             transform: translateY(-6px);
             box-shadow: 0 20px 50px rgba(0, 0, 0, .08);
@@ -276,11 +264,11 @@
         .property-image {
             position: relative;
             width: 100%;
-            height: 300px;
+            height: 390px;
+            min-height: 390px;
             overflow: hidden;
-            border-radius: 0;
+            border-radius: 24px 24px 0 0 !important;
         }
-
         .property-image img {
             width: 100%;
             height: 100%;
@@ -288,7 +276,6 @@
             border-radius: 0;
             transition: transform .5s ease;
         }
-
         .property:hover .property-image img {
             transform: scale(1.05);
         }
@@ -314,7 +301,7 @@
             width: 36px;
             height: 36px;
             border: none;
-            border-radius: 0;
+            border-radius: 50% !important;
             background: rgba(255, 255, 255, .92);
             backdrop-filter: blur(10px);
             display: flex;
@@ -324,52 +311,55 @@
             cursor: pointer;
             transition: .2s ease;
         }
-
         .favorite:hover {
             transform: scale(1.08);
         }
 
         .property-info {
             padding: 20px;
+            border-radius: 0 0 24px 24px !important;
         }
-
         .property-info h3 {
             font-size: 17px;
             letter-spacing: -.5px;
             margin-bottom: 7px;
         }
-
         .property-location {
             color: #888;
             font-size: 10px;
             margin-bottom: 18px;
         }
-
         .property-bottom {
             display: flex;
             justify-content: space-between;
-            align-items: flex-end;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
         }
-
+        .property-price-section {
+            flex: 1;
+        }
         .property-price {
             font-size: 18px;
             font-weight: 600;
             letter-spacing: -.7px;
         }
-
         .property-price small {
             font-size: 9px;
             color: #888;
             font-weight: 400;
         }
-
         .property-details {
             display: flex;
             gap: 12px;
             color: #777;
             font-size: 9px;
         }
-
+        .property-actions {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
         .property-button {
             width: 34px;
             height: 34px;
@@ -384,12 +374,39 @@
             cursor: pointer;
             transition: .25s ease;
         }
-
         .property:hover .property-button {
             transform: rotate(45deg);
         }
 
-        /* ========== SEÇÃO ESCURA ========== */
+        /* =====================================================
+           BOTÃO DE COMPRA (Kiwify)
+        ===================================================== */
+        .buy-button {
+            background: #668f4b;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-radius: 4px !important;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-family: inherit;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .buy-button:hover {
+            background: #557a3a;
+            transform: scale(1.05);
+        }
+
+        /* =====================================================
+           SEÇÃO ESCURA
+        ===================================================== */
         .more {
             min-height: 500px;
             padding: 120px 42px;
@@ -400,17 +417,14 @@
             justify-content: center;
             text-align: center;
         }
-
         .more-content {
             max-width: 700px;
         }
-
         .more h2 {
             font-size: clamp(40px, 5vw, 70px);
             letter-spacing: -3px;
             line-height: 1;
         }
-
         .more p {
             margin-top: 25px;
             color: #aaa;
@@ -418,34 +432,38 @@
             line-height: 1.7;
         }
 
-        /* ========== RESPONSIVO — TABLET ========== */
+        /* =====================================================
+           RESPONSIVO — TABLET
+        ===================================================== */
         @media (max-width: 1000px) {
             header {
                 padding: 0 28px;
             }
-
             .hero {
                 padding-left: 28px;
                 padding-right: 28px;
             }
-
             .visual {
                 width: calc(100% + 56px);
                 margin-left: -28px;
                 height: 450px;
             }
-
             .properties {
                 padding-left: 28px;
                 padding-right: 28px;
             }
-
             .property-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
+            .property-image {
+                height: 390px;
+                min-height: 390px;
+            }
         }
 
-        /* ========== RESPONSIVO — MOBILE ========== */
+        /* =====================================================
+           RESPONSIVO — MOBILE
+        ===================================================== */
         @media (max-width: 780px) {
             header {
                 height: auto;
@@ -455,15 +473,12 @@
                 background: #f5f5f3;
                 border-bottom: 1px solid #e0e0d8;
             }
-
             .logo {
                 display: none !important;
             }
-
             .nav {
                 display: none;
             }
-
             .header-button {
                 display: none !important;
             }
@@ -475,7 +490,6 @@
                 gap: 10px;
                 margin-top: 4px;
             }
-
             .profile-icon {
                 width: 36px;
                 height: 36px;
@@ -491,12 +505,10 @@
                 border: 2px solid #ccc;
                 transition: all 0.2s;
             }
-
             .profile-icon:hover {
                 border-color: #668f4b;
                 background: #d4d4cc;
             }
-
             .notification-icon {
                 width: 36px;
                 height: 36px;
@@ -509,29 +521,25 @@
                 flex-shrink: 0;
                 transition: all 0.2s;
             }
-
             .notification-icon:hover {
                 color: #668f4b;
             }
-
             .search-mobile {
                 flex: 1;
                 background: #fff;
                 border-radius: 4px;
                 overflow: hidden;
-                box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+                box-shadow: 0 1px 2px rgba(0,0,0,0.06);
                 border: 1px solid #e0e0d8;
                 align-items: center;
                 display: flex;
             }
-
             .search-input-wrapper {
                 flex: 1;
                 display: flex;
                 align-items: center;
                 background: #fff;
             }
-
             .search-input-wrapper input {
                 flex: 1;
                 border: none;
@@ -542,7 +550,6 @@
                 background: #fff;
                 color: #111;
             }
-
             .search-input-wrapper button {
                 background: #fff;
                 border: none;
@@ -561,7 +568,6 @@
                 overflow: hidden;
                 border-bottom: 1px solid #e8e8e0;
             }
-
             .nav-mobile .nav-fixed {
                 flex-shrink: 0;
                 padding: 4px 14px 4px 16px;
@@ -571,7 +577,6 @@
                 border-right: 1px solid #e0e0d8;
                 white-space: nowrap;
             }
-
             .nav-mobile .nav-scroll {
                 display: flex;
                 gap: 8px;
@@ -582,11 +587,9 @@
                 scrollbar-width: none;
                 -webkit-overflow-scrolling: touch;
             }
-
             .nav-mobile .nav-scroll::-webkit-scrollbar {
                 display: none;
             }
-
             .nav-mobile .nav-scroll a {
                 text-decoration: none;
                 color: #444;
@@ -597,12 +600,10 @@
                 border-bottom: 2px solid transparent;
                 flex-shrink: 0;
             }
-
             .nav-mobile .nav-scroll a.active {
                 border-bottom-color: #668f4b;
                 color: #668f4b;
             }
-
             .nav-mobile .nav-scroll a:hover {
                 border-bottom-color: #668f4b;
                 color: #668f4b;
@@ -613,7 +614,6 @@
                 padding: 0;
                 background: #f5f5f3;
             }
-
             .visual {
                 width: 100%;
                 height: 200px;
@@ -624,11 +624,9 @@
                 background: #e8e8e0;
                 cursor: grab;
             }
-
             .visual:active {
                 cursor: grabbing;
             }
-
             .house-image {
                 width: 100%;
                 height: 100%;
@@ -636,12 +634,10 @@
                 display: none;
                 transition: opacity 0.3s ease;
             }
-
             .house-image.active {
                 display: block;
                 opacity: 1;
             }
-
             .dot {
                 display: none;
             }
@@ -656,17 +652,15 @@
                 z-index: 10;
                 align-items: center;
             }
-
             .slide-dots span {
                 width: 8px;
                 height: 8px;
                 border-radius: 50%;
-                background: rgba(255, 255, 255, 0.6);
+                background: rgba(255,255,255,0.6);
                 cursor: pointer;
                 transition: all 0.3s ease;
-                border: 1px solid rgba(255, 255, 255, 0.2);
+                border: 1px solid rgba(255,255,255,0.2);
             }
-
             .slide-dots span.active {
                 background: #668f4b;
                 width: 24px;
@@ -681,7 +675,6 @@
                 position: relative;
                 overflow: hidden;
             }
-
             .badge-carousel {
                 position: relative;
                 width: 100%;
@@ -689,18 +682,15 @@
                 -webkit-overflow-scrolling: touch;
                 scrollbar-width: none;
             }
-
             .badge-carousel::-webkit-scrollbar {
                 display: none;
             }
-
             .badge-track {
                 display: flex;
                 gap: 16px;
                 padding: 4px 0;
                 width: max-content;
             }
-
             .badge-wrapper {
                 display: flex;
                 flex-direction: column;
@@ -710,13 +700,10 @@
                 flex: 0 0 auto;
                 min-width: 80px;
             }
-
-            /* ---- CATEGORIAS CIRCULARES (BOLA) ---- */
             .badge {
                 background: #fff;
                 border-radius: 50% !important;
-                /* circular perfeito */
-                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+                box-shadow: 0 1px 3px rgba(0,0,0,0.05);
                 border: 1px solid #e8e8e0;
                 width: 70px;
                 height: 70px;
@@ -725,12 +712,10 @@
                 justify-content: center;
                 overflow: hidden;
             }
-
             .badge-icon {
                 font-size: 32px;
                 line-height: 1;
             }
-
             .badge-label {
                 font-size: 11px;
                 font-weight: 500;
@@ -742,66 +727,70 @@
             .properties {
                 padding: 40px 16px 60px;
             }
-
             .properties-header {
                 align-items: flex-start;
                 flex-direction: column;
                 gap: 16px;
                 margin-bottom: 24px;
             }
-
             .properties-title h2 {
                 font-size: 32px;
                 letter-spacing: -2px;
             }
-
             .property-grid {
                 display: grid;
                 grid-template-columns: repeat(2, 1fr);
                 gap: 12px;
             }
-
             .property-image {
-                height: 220px;
+                height: 330px;
+                min-height: 330px;
+                border-radius: 20px 20px 0 0 !important;
             }
-
+            .property {
+                border-radius: 20px !important;
+            }
             .property-info {
                 padding: 14px;
+                border-radius: 0 0 20px 20px !important;
             }
-
             .property-info h3 {
                 font-size: 14px;
                 margin-bottom: 6px;
             }
-
             .property-location {
                 font-size: 10px;
                 margin-bottom: 12px;
             }
-
             .property-price {
                 font-size: 16px;
             }
-
             .property-details {
                 font-size: 9px;
                 gap: 8px;
                 flex-wrap: wrap;
             }
-
+            .property-actions {
+                justify-content: space-between;
+                width: 100%;
+            }
+            .buy-button {
+                flex: 1;
+                justify-content: center;
+                padding: 10px;
+                font-size: 11px;
+            }
             .property-button {
                 width: 28px;
                 height: 28px;
                 font-size: 11px;
             }
-
             .property-badge {
                 font-size: 8px;
                 padding: 5px 10px;
                 top: 10px;
                 left: 10px;
             }
-
             .favorite {
                 width: 30px;
                 height: 30px;
@@ -809,18 +798,20 @@
                 top: 10px;
                 right: 10px;
             }
-
             .more {
                 padding: 60px 20px;
                 min-height: auto;
             }
-
             .more h2 {
                 font-size: 28px;
             }
-
             .more p {
                 font-size: 12px;
+            }
+
+            .property-bottom {
+                flex-direction: column;
+                align-items: stretch;
             }
         }
 
@@ -828,244 +819,128 @@
             .visual {
                 height: 160px;
             }
-
             .property-image {
-                height: 180px;
+                height: 220px;
+                min-height: 220px;
             }
-
             .property-info {
                 padding: 10px;
             }
-
             .property-info h3 {
                 font-size: 12px;
             }
-
             .property-price {
                 font-size: 14px;
             }
-
             .property-details {
                 font-size: 8px;
                 gap: 4px;
             }
-
             .property-button {
                 width: 24px;
                 height: 24px;
                 font-size: 10px;
             }
-
             .property-badge {
                 font-size: 7px;
                 padding: 4px 8px;
             }
-
             .favorite {
                 width: 26px;
                 height: 26px;
                 font-size: 12px;
             }
-
             .badge {
                 width: 60px;
                 height: 60px;
             }
-
             .badge-icon {
                 font-size: 28px;
             }
-
             .badge-label {
                 font-size: 10px;
             }
-
             .badge-wrapper {
                 min-width: 70px;
             }
-
             .nav-mobile .nav-fixed {
                 font-size: 11px;
                 padding: 4px 10px 4px 12px;
             }
-
             .nav-mobile .nav-scroll a {
                 font-size: 10px;
                 padding: 4px 4px;
             }
-
             .profile-icon {
                 width: 30px;
                 height: 30px;
                 font-size: 14px;
             }
-
             .notification-icon {
                 width: 30px;
                 height: 30px;
                 font-size: 16px;
             }
-
             .search-mobile-wrapper {
                 gap: 6px;
             }
-
             .search-input-wrapper input {
                 font-size: 11px;
                 padding: 6px 10px;
             }
-
             .search-input-wrapper button {
                 font-size: 12px;
                 padding: 6px 10px;
             }
-
             .slide-dots span {
                 width: 6px;
                 height: 6px;
             }
-
             .slide-dots span.active {
                 width: 18px;
             }
+            .buy-button {
+                font-size: 10px;
+                padding: 8px;
+            }
         }
 
-        /* ========== GARANTIA DE ZERO ARREDONDAMENTO (exceto mobile circular) ========== */
+        /* =====================================================
+           GARANTIA — ZERO ARREDONDAMENTO (exceto mobile)
+        ===================================================== */
         .header-button,
         .primary-button,
         .card,
         .card-arrow,
-        .property,
-        .property-image,
-        .property-image img,
         .property-badge,
-        .favorite,
-        .property-button,
         .house-image {
             border-radius: 0 !important;
         }
-
         img {
             border-radius: 0 !important;
         }
-
-        button {
+        button:not(.buy-button):not(.favorite) {
             border-radius: 0 !important;
         }
 
         @media (max-width: 780px) {
-
             .search-mobile,
             .search-mobile input,
             .search-mobile button {
                 border-radius: 4px !important;
             }
-
             .profile-icon {
                 border-radius: 50% !important;
             }
-
             .slide-dots span {
                 border-radius: 50% !important;
             }
-
             .slide-dots span.active {
                 border-radius: 4px !important;
             }
         }
-
-        /* ========== DRIPPANDO — REFINAMENTO ========== */
-        .badge-icon {
-            width: 82px !important;
-            height: 82px !important;
-            min-width: 82px;
-            border-radius: 50% !important;
-            display: flex !important;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            margin: 0 auto 10px;
-            font-size: 30px;
-            aspect-ratio: 1/1;
-        }
-
-        .category img,
-        .categories img,
-        .category-item img,
-        .badge img {
-            border-radius: 50% !important;
-        }
-
-        .category,
-        .category-item,
-        .badge {
-            text-align: center;
-        }
-
-        .property {
-            border-radius: 24px !important;
-            overflow: hidden !important;
-        }
-
-        .property-image {
-            height: 390px !important;
-            min-height: 390px !important;
-            border-radius: 24px 24px 0 0 !important;
-            overflow: hidden !important;
-        }
-
-        .property-image img {
-            width: 100% !important;
-            height: 100% !important;
-            object-fit: cover !important;
-        }
-
-        .property-info {
-            border-radius: 0 0 24px 24px !important;
-        }
-
-        .property-image .favorite {
-            border-radius: 50% !important;
-        }
-
-        @media (min-width: 981px) {
-            .property-image {
-                height: 430px !important;
-                min-height: 430px !important;
-            }
-        }
-
-        @media (min-width: 781px) and (max-width: 980px) {
-            .property-image {
-                height: 390px !important;
-                min-height: 390px !important;
-            }
-        }
-
-        @media (max-width: 780px) {
-            .badge-icon {
-                width: 72px !important;
-                height: 72px !important;
-                min-width: 72px;
-            }
-
-            .property {
-                border-radius: 20px !important;
-            }
-
-            .property-image {
-                height: 330px !important;
-                min-height: 330px !important;
-                border-radius: 20px 20px 0 0 !important;
-            }
-
-            .property-info {
-                border-radius: 0 0 20px 20px !important;
-            }
-        }
     </style>
 </head>
-
 <body>
 
     <!-- ========== HEADER ========== -->
@@ -1075,6 +950,7 @@
             <a href="#imoveis">Coleção</a>
             <a href="#hospedagem">Marcas</a>
             <a href="#como-funciona">Sobre a Drippando</a>
+            <a href="#carrinho" style="color: #668f4b;" onclick="verCarrinho(); return false;">🛒 Carrinho</a>
         </nav>
         <button class="header-button" onclick="irParaColecao()">Explorar coleção</button>
 
@@ -1082,7 +958,7 @@
             <div class="profile-icon"><span>👤</span></div>
             <div class="search-mobile">
                 <div class="search-input-wrapper">
-                    <input type="text" placeholder="Buscar roupas, sapatos e marcas..." />
+                    <input type="text" placeholder="Buscar roupas, sapatos e marcas...">
                     <button>🔍</button>
                 </div>
             </div>
@@ -1094,55 +970,42 @@
     <div class="nav-mobile" style="display:none;">
         <span class="nav-fixed">Drippando</span>
         <div class="nav-scroll">
-            <a href="#" class="active">Tudo</a><a href="#">Roupas</a><a href="#">Sapatos</a>
-            <a href="#">Bolsas</a><a href="#">Acessórios</a><a href="#">Streetwear</a><a href="#">Luxo</a>
+            <a href="#" class="active">Tudo</a>
+            <a href="#">Roupas</a>
+            <a href="#">Sapatos</a>
+            <a href="#">Bolsas</a>
+            <a href="#">Acessórios</a>
+            <a href="#">Streetwear</a>
+            <a href="#">Luxo</a>
         </div>
     </div>
 
     <!-- ========== HERO ========== -->
     <main class="hero">
         <div class="visual">
-            <span class="dot dot-1"></span><span class="dot dot-2"></span><span class="dot dot-3"></span>
-            <img class="house-image active"
-                src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=90"
-                alt="Coleção de moda de luxo" />
-            <img class="house-image"
-                src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1600&q=90"
-                alt="Roupas premium" />
-            <img class="house-image"
-                src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=90"
-                alt="Moda contemporânea" />
-            <div class="slide-dots"><span class="active"></span><span></span><span></span></div>
+            <span class="dot dot-1"></span>
+            <span class="dot dot-2"></span>
+            <span class="dot dot-3"></span>
+            <img class="house-image active" src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=90" alt="Coleção de moda de luxo">
+            <img class="house-image" src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1600&q=90" alt="Roupas premium">
+            <img class="house-image" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=90" alt="Moda contemporânea">
+            <div class="slide-dots">
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+            </div>
         </div>
 
         <!-- BADGES CIRCULARES (mobile) -->
         <div class="badge-section" style="display:none;">
             <div class="badge-carousel">
                 <div class="badge-track">
-                    <div class="badge-wrapper">
-                        <div class="badge"><span class="badge-icon">👕</span></div>
-                        <div class="badge-label">Roupas</div>
-                    </div>
-                    <div class="badge-wrapper">
-                        <div class="badge"><span class="badge-icon">👟</span></div>
-                        <div class="badge-label">Sapatos</div>
-                    </div>
-                    <div class="badge-wrapper">
-                        <div class="badge"><span class="badge-icon">👜</span></div>
-                        <div class="badge-label">Bolsas</div>
-                    </div>
-                    <div class="badge-wrapper">
-                        <div class="badge"><span class="badge-icon">🕶️</span></div>
-                        <div class="badge-label">Acessórios</div>
-                    </div>
-                    <div class="badge-wrapper">
-                        <div class="badge"><span class="badge-icon">✨</span></div>
-                        <div class="badge-label">Streetwear</div>
-                    </div>
-                    <div class="badge-wrapper">
-                        <div class="badge"><span class="badge-icon">💎</span></div>
-                        <div class="badge-label">Luxo</div>
-                    </div>
+                    <div class="badge-wrapper"><div class="badge"><span class="badge-icon">👕</span></div><div class="badge-label">Roupas</div></div>
+                    <div class="badge-wrapper"><div class="badge"><span class="badge-icon">👟</span></div><div class="badge-label">Sapatos</div></div>
+                    <div class="badge-wrapper"><div class="badge"><span class="badge-icon">👜</span></div><div class="badge-label">Bolsas</div></div>
+                    <div class="badge-wrapper"><div class="badge"><span class="badge-icon">🕶️</span></div><div class="badge-label">Acessórios</div></div>
+                    <div class="badge-wrapper"><div class="badge"><span class="badge-icon">✨</span></div><div class="badge-label">Streetwear</div></div>
+                    <div class="badge-wrapper"><div class="badge"><span class="badge-icon">💎</span></div><div class="badge-label">Luxo</div></div>
                 </div>
             </div>
         </div>
@@ -1162,8 +1025,7 @@
             <!-- Produto 1 -->
             <article class="property">
                 <div class="property-image">
-                    <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1200&q=90"
-                        alt="Jaqueta de couro premium" />
+                    <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1200&q=90" alt="Jaqueta de couro premium">
                     <span class="property-badge">Destaque</span>
                     <button class="favorite" aria-label="Favoritar produto">♡</button>
                 </div>
@@ -1171,19 +1033,24 @@
                     <h3>Jaqueta de Couro Signature</h3>
                     <div class="property-location">Gucci • Coleção premium</div>
                     <div class="property-bottom">
-                        <div>
+                        <div class="property-price-section">
                             <div class="property-price">R$ 8.490,00</div>
                             <div class="property-details">Couro legítimo • Edição premium</div>
                         </div>
-                        <button class="property-button" aria-label="Ver produto">↗</button>
+                        <div class="property-actions">
+                            <button class="buy-button" onclick="comprarProduto('Jaqueta de Couro Signature', 8490, 'https://pay.kiwify.com.br/SlfXa1X')">
+                                🛒 Comprar
+                            </button>
+                            <button class="property-button" aria-label="Ver produto">↗</button>
+                        </div>
                     </div>
                 </div>
             </article>
+
             <!-- Produto 2 -->
             <article class="property">
                 <div class="property-image">
-                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=90"
-                        alt="Tênis de luxo" />
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=90" alt="Tênis de luxo">
                     <span class="property-badge">Sneakers</span>
                     <button class="favorite" aria-label="Favoritar produto">♡</button>
                 </div>
@@ -1191,19 +1058,24 @@
                     <h3>Sneaker Runner Lux</h3>
                     <div class="property-location">Balenciaga • Seleção exclusiva</div>
                     <div class="property-bottom">
-                        <div>
+                        <div class="property-price-section">
                             <div class="property-price">R$ 6.990,00</div>
                             <div class="property-details">Tamanho 35–44 • Original</div>
                         </div>
-                        <button class="property-button" aria-label="Ver produto">↗</button>
+                        <div class="property-actions">
+                            <button class="buy-button" onclick="comprarProduto('Sneaker Runner Lux', 6990, 'https://pay.kiwify.com.br/16zSS9F')">
+                                🛒 Comprar
+                            </button>
+                            <button class="property-button" aria-label="Ver produto">↗</button>
+                        </div>
                     </div>
                 </div>
             </article>
+
             <!-- Produto 3 -->
             <article class="property">
                 <div class="property-image">
-                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1200&q=90"
-                        alt="Bolsa de luxo" />
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1200&q=90" alt="Bolsa de luxo">
                     <span class="property-badge">Luxo</span>
                     <button class="favorite" aria-label="Favoritar produto">♡</button>
                 </div>
@@ -1211,19 +1083,24 @@
                     <h3>Bolsa Milano Icon</h3>
                     <div class="property-location">Prada • Linha feminina</div>
                     <div class="property-bottom">
-                        <div>
+                        <div class="property-price-section">
                             <div class="property-price">R$ 12.800,00</div>
                             <div class="property-details">Couro italiano • Acabamento premium</div>
                         </div>
-                        <button class="property-button" aria-label="Ver produto">↗</button>
+                        <div class="property-actions">
+                            <button class="buy-button" onclick="comprarProduto('Bolsa Milano Icon', 12800, 'https://pay.kiwify.com.br/Seu-Link-Aqui-3')">
+                                🛒 Comprar
+                            </button>
+                            <button class="property-button" aria-label="Ver produto">↗</button>
+                        </div>
                     </div>
                 </div>
             </article>
+
             <!-- Produto 4 -->
             <article class="property">
                 <div class="property-image">
-                    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1200&q=90"
-                        alt="Jaqueta de grife" />
+                    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1200&q=90" alt="Jaqueta de grife">
                     <span class="property-badge">Exclusivo</span>
                     <button class="favorite" aria-label="Favoritar produto">♡</button>
                 </div>
@@ -1231,19 +1108,24 @@
                     <h3>Leather Jacket Paris</h3>
                     <div class="property-location">Louis Vuitton • Edição limitada</div>
                     <div class="property-bottom">
-                        <div>
+                        <div class="property-price-section">
                             <div class="property-price">R$ 10.990,00</div>
                             <div class="property-details">Corte premium • Coleção atual</div>
                         </div>
-                        <button class="property-button" aria-label="Ver produto">↗</button>
+                        <div class="property-actions">
+                            <button class="buy-button" onclick="comprarProduto('Leather Jacket Paris', 10990, 'https://pay.kiwify.com.br/16zSS9F')">
+                                🛒 Comprar
+                            </button>
+                            <button class="property-button" aria-label="Ver produto">↗</button>
+                        </div>
                     </div>
                 </div>
             </article>
+
             <!-- Produto 5 -->
             <article class="property">
                 <div class="property-image">
-                    <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=90"
-                        alt="Look de alta moda" />
+                    <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=90" alt="Look de alta moda">
                     <span class="property-badge">Novo</span>
                     <button class="favorite" aria-label="Favoritar produto">♡</button>
                 </div>
@@ -1251,19 +1133,24 @@
                     <h3>Silk Atelier Dress</h3>
                     <div class="property-location">Dior • Alta moda</div>
                     <div class="property-bottom">
-                        <div>
+                        <div class="property-price-section">
                             <div class="property-price">R$ 14.500,00</div>
                             <div class="property-details">Seda premium • Modelagem exclusiva</div>
                         </div>
-                        <button class="property-button" aria-label="Ver produto">↗</button>
+                        <div class="property-actions">
+                            <button class="buy-button" onclick="comprarProduto('Silk Atelier Dress', 14500, 'https://pay.kiwify.com.br/seu-link-aqui-5')">
+                                🛒 Comprar
+                            </button>
+                            <button class="property-button" aria-label="Ver produto">↗</button>
+                        </div>
                     </div>
                 </div>
             </article>
+
             <!-- Produto 6 -->
             <article class="property">
                 <div class="property-image">
-                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1200&q=90"
-                        alt="Bolsa premium" />
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1200&q=90" alt="Bolsa premium">
                     <span class="property-badge">Best seller</span>
                     <button class="favorite" aria-label="Favoritar produto">♡</button>
                 </div>
@@ -1271,11 +1158,16 @@
                     <h3>London Leather Bag</h3>
                     <div class="property-location">Burberry • Coleção signature</div>
                     <div class="property-bottom">
-                        <div>
+                        <div class="property-price-section">
                             <div class="property-price">R$ 7.890,00</div>
                             <div class="property-details">Couro premium • Edição especial</div>
                         </div>
-                        <button class="property-button" aria-label="Ver produto">↗</button>
+                        <div class="property-actions">
+                            <button class="buy-button" onclick="comprarProduto('London Leather Bag', 7890, 'https://pay.kiwify.com.br/seu-link-aqui-6')">
+                                🛒 Comprar
+                            </button>
+                            <button class="property-button" aria-label="Ver produto">↗</button>
+                        </div>
                     </div>
                 </div>
             </article>
@@ -1286,20 +1178,64 @@
     <section class="more" id="como-funciona">
         <div class="more-content">
             <h2>Seu estilo. Sua assinatura.</h2>
-            <p>Pesquise produtos, encontre marcas, conheça acessórios e descubra novas possibilidades através do
-                Drippando.</p>
+            <p>Pesquise produtos, encontre marcas, conheça acessórios e descubra novas possibilidades através do Drippando.</p>
         </div>
     </section>
 
     <!-- ========== JAVASCRIPT ========== -->
     <script>
-        // Mostrar elementos mobile
+        // ========== FUNÇÃO DE COMPRA ==========
+        function comprarProduto(nome, preco, linkKiwify) {
+            console.log(`🛒 Produto: ${nome} | Preço: R$ ${(preco/100).toFixed(2)}`);
+            adicionarAoCarrinho(nome, preco);
+            window.open(linkKiwify, '_blank');
+            alert(`✅ Redirecionando para o pagamento de:\n${nome}\nR$ ${(preco/100).toFixed(2)}`);
+        }
+
+        // ========== CARRINHO ==========
+        let carrinho = [];
+
+        function adicionarAoCarrinho(nome, preco) {
+            const existente = carrinho.find(i => i.nome === nome);
+            if (existente) {
+                existente.quantidade++;
+            } else {
+                carrinho.push({ id: Date.now(), nome, preco, quantidade: 1 });
+            }
+            atualizarContadorCarrinho();
+        }
+
+        function atualizarContadorCarrinho() {
+            const total = carrinho.reduce((sum, item) => sum + item.quantidade, 0);
+            document.querySelectorAll('a[href="#carrinho"]').forEach(link => {
+                link.textContent = total > 0 ? `🛒 Carrinho (${total})` : '🛒 Carrinho';
+            });
+        }
+
+        function verCarrinho() {
+            if (carrinho.length === 0) {
+                alert('🛒 Seu carrinho está vazio!');
+                return;
+            }
+            let msg = '🛒 SEU CARRINHO:\n\n';
+            let total = 0;
+            carrinho.forEach((item, i) => {
+                const subtotal = (item.preco * item.quantidade) / 100;
+                total += subtotal;
+                msg += `${i+1}. ${item.nome} x${item.quantidade} = R$ ${subtotal.toFixed(2)}\n`;
+            });
+            msg += `\n💰 TOTAL: R$ ${total.toFixed(2)}`;
+            alert(msg);
+        }
+
+        // ========== MOBILE ==========
         function toggleMobileElements() {
             const isMobile = window.innerWidth <= 780;
             document.querySelector('.search-mobile-wrapper').style.display = isMobile ? 'flex' : 'none';
             document.querySelector('.nav-mobile').style.display = isMobile ? 'flex' : 'none';
             document.querySelector('.badge-section').style.display = isMobile ? 'flex' : 'none';
         }
+
         window.addEventListener('load', toggleMobileElements);
         window.addEventListener('resize', toggleMobileElements);
 
@@ -1307,22 +1243,13 @@
             document.getElementById("imoveis").scrollIntoView({ behavior: "smooth" });
         }
 
-        // Favoritos
-        document.querySelectorAll(".favorite").forEach(function (btn) {
-            btn.addEventListener("click", function (e) {
-                e.stopPropagation();
-                btn.textContent = btn.textContent.trim() === "♡" ? "♥" : "♡";
-            });
-        });
-
-        // Slide swipe (mobile + desktop)
+        // ========== SLIDE ==========
         let currentSlide = 0;
-        const images = document.querySelectorAll('.visual .house-image');
-        const dots = document.querySelectorAll('.slide-dots span');
-        let touchStartX = 0, touchEndX = 0, isDragging = false;
-        const visual = document.querySelector('.visual');
 
         function moveSlide(direction) {
+            const images = document.querySelectorAll('.visual .house-image');
+            const dots = document.querySelectorAll('.slide-dots span');
+            if (images.length === 0) return;
             images.forEach(img => img.classList.remove('active'));
             dots.forEach(d => d.classList.remove('active'));
             currentSlide = (currentSlide + direction + images.length) % images.length;
@@ -1330,30 +1257,59 @@
             dots[currentSlide].classList.add('active');
         }
 
+        // ========== FAVORITOS ==========
+        document.querySelectorAll(".favorite").forEach(function(btn) {
+            btn.addEventListener("click", function(e) {
+                e.stopPropagation();
+                btn.textContent = btn.textContent.trim() === "♡" ? "♥" : "♡";
+            });
+        });
+
+        // ========== SWIPE ==========
+        const visual = document.querySelector('.visual');
+        let touchStartX = 0;
+        let isDragging = false;
+
         if (visual) {
-            visual.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; isDragging = true; }, { passive: true });
-            visual.addEventListener('touchend', e => {
+            visual.addEventListener('touchstart', function(e) {
+                touchStartX = e.touches[0].clientX;
+                isDragging = true;
+            }, { passive: true });
+
+            visual.addEventListener('touchend', function(e) {
                 if (!isDragging) return;
                 isDragging = false;
-                touchEndX = e.changedTouches[0].clientX;
-                const diff = touchStartX - touchEndX;
+                const diff = touchStartX - e.changedTouches[0].clientX;
                 if (Math.abs(diff) > 50) moveSlide(diff > 0 ? 1 : -1);
             }, { passive: true });
 
-            let mouseStartX = 0, isMouseDown = false;
-            visual.addEventListener('mousedown', e => { mouseStartX = e.clientX; isMouseDown = true; e.preventDefault(); });
-            visual.addEventListener('mouseup', e => {
+            let mouseStartX = 0;
+            let isMouseDown = false;
+
+            visual.addEventListener('mousedown', function(e) {
+                mouseStartX = e.clientX;
+                isMouseDown = true;
+                e.preventDefault();
+            });
+
+            visual.addEventListener('mouseup', function(e) {
                 if (!isMouseDown) return;
                 isMouseDown = false;
                 const diff = mouseStartX - e.clientX;
                 if (Math.abs(diff) > 50) moveSlide(diff > 0 ? 1 : -1);
             });
-            visual.addEventListener('mouseleave', () => { isMouseDown = false; });
+
+            visual.addEventListener('mouseleave', function() {
+                isMouseDown = false;
+            });
         }
 
-        dots.forEach((dot, i) => {
-            dot.addEventListener('click', e => {
+        // Dots click
+        document.querySelectorAll('.slide-dots span').forEach((dot, i) => {
+            dot.addEventListener('click', function(e) {
                 e.stopPropagation();
+                const images = document.querySelectorAll('.visual .house-image');
+                const dots = document.querySelectorAll('.slide-dots span');
                 images.forEach(img => img.classList.remove('active'));
                 dots.forEach(d => d.classList.remove('active'));
                 currentSlide = i;
@@ -1362,17 +1318,24 @@
             });
         });
 
-        // Auto slide (mobile)
-        let autoSlide = setInterval(() => { if (window.innerWidth <= 780) moveSlide(1); }, 5000);
-        visual?.addEventListener('touchstart', () => clearInterval(autoSlide));
+        // Auto slide
+        let autoSlide = setInterval(() => {
+            if (window.innerWidth <= 780) moveSlide(1);
+        }, 5000);
 
-        // Inicializar
-        window.addEventListener('load', function () {
+        document.querySelector('.visual')?.addEventListener('touchstart', () => clearInterval(autoSlide));
+
+        // Init
+        window.addEventListener('load', function() {
+            const images = document.querySelectorAll('.visual .house-image');
+            const dots = document.querySelectorAll('.slide-dots span');
             images.forEach((img, i) => img.classList.toggle('active', i === 0));
             dots.forEach((d, i) => d.classList.toggle('active', i === 0));
-            toggleMobileElements();
         });
-    </script>
-</body>
 
+        console.log('🚀 Drippando - Loja de luxo integrada com Kiwify');
+        console.log('📦 ' + document.querySelectorAll('.property').length + ' produtos disponíveis');
+    </script>
+
+</body>
 </html>
