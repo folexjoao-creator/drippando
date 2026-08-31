@@ -2,25 +2,15 @@
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Drippando — Moda de luxo, do seu jeito</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet"
-    >
-
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
     <style>
-
-        /* =====================================================
-           RESET
-        ===================================================== */
-
+        /* ========== RESET ========== */
         * {
             margin: 0;
             padding: 0;
@@ -43,21 +33,14 @@
             font-family: inherit;
         }
 
-
-        /* =====================================================
-           HEADER
-        ===================================================== */
-
+        /* ========== HEADER ========== */
         header {
             height: 82px;
             width: 100%;
-
             padding: 0 42px;
-
             display: flex;
             align-items: center;
             justify-content: space-between;
-
             position: relative;
             z-index: 50;
         }
@@ -70,26 +53,19 @@
 
         .nav {
             position: absolute;
-
             left: 50%;
             top: 50%;
-
             transform: translate(-50%, -50%);
-
             display: flex;
             align-items: center;
-
             gap: 38px;
         }
 
         .nav a {
             text-decoration: none;
-
             color: #242424;
-
             font-size: 11px;
             font-weight: 500;
-
             transition: opacity .2s ease;
         }
 
@@ -99,19 +75,13 @@
 
         .header-button {
             border: none;
-
             background: #111;
             color: white;
-
             border-radius: 0;
-
             padding: 13px 23px;
-
             font-size: 10px;
             font-weight: 500;
-
             cursor: pointer;
-
             transition: .25s ease;
         }
 
@@ -120,43 +90,24 @@
             background: #2b2b2b;
         }
 
-
-        /* =====================================================
-           HERO
-        ===================================================== */
-
+        /* ========== HERO ========== */
         .hero {
             position: relative;
-
             min-height: auto;
-
-            padding:
-                0
-                42px
-                0px;
-
+            padding: 0 42px 0px;
             display: flex;
             flex-direction: column;
         }
 
-
-        /* =====================================================
-           IMAGEM HERO
-        ===================================================== */
-
+        /* ========== IMAGEM HERO ========== */
         .visual {
             position: relative;
-
             width: calc(100% + 84px);
-
             height: 515px;
-
             margin-left: -42px;
-
             display: flex;
             align-items: center;
             justify-content: center;
-
             overflow: hidden;
             cursor: grab;
             user-select: none;
@@ -170,21 +121,12 @@
         .house-image {
             width: 100%;
             height: 100%;
-
             object-fit: cover;
-
             object-position: center center;
-
             border-radius: 0;
-
             clip-path: none;
-
-            filter:
-                saturate(.95)
-                contrast(1.03);
-
+            filter: saturate(.95) contrast(1.03);
             box-shadow: none;
-
             transition: transform 0.3s ease;
             display: none;
         }
@@ -193,27 +135,18 @@
             display: block;
         }
 
-
-        /* =====================================================
-           DETALHES
-        ===================================================== */
-
+        /* ========== DOTS ========== */
         .dot {
             position: absolute;
-
             border-radius: 50%;
-
             background: #111;
-
             opacity: .12;
-
             z-index: 2;
         }
 
         .dot-1 {
             width: 5px;
             height: 5px;
-
             left: 22%;
             top: 53%;
         }
@@ -221,7 +154,6 @@
         .dot-2 {
             width: 4px;
             height: 4px;
-
             right: 19%;
             top: 43%;
         }
@@ -229,12 +161,10 @@
         .dot-3 {
             width: 6px;
             height: 6px;
-
             right: 27%;
             bottom: 13%;
         }
 
-        /* Dots do slide */
         .slide-dots {
             display: flex !important;
             position: absolute;
@@ -250,10 +180,10 @@
             width: 10px;
             height: 10px;
             border-radius: 50%;
-            background: rgba(255,255,255,0.5);
+            background: rgba(255, 255, 255, 0.5);
             cursor: pointer;
             transition: all 0.3s ease;
-            border: 1px solid rgba(255,255,255,0.3);
+            border: 1px solid rgba(255, 255, 255, 0.3);
         }
 
         .slide-dots span.active {
@@ -264,26 +194,19 @@
         }
 
         .slide-dots span:hover {
-            background: rgba(255,255,255,0.8);
+            background: rgba(255, 255, 255, 0.8);
         }
 
-
-        /* =====================================================
-           SEÇÃO DE PRODUTOS
-        ===================================================== */
-
+        /* ========== SEÇÃO DE PRODUTOS ========== */
         .properties {
             padding: 110px 42px 130px;
-
             background: #f5f5f3;
         }
 
         .properties-header {
             display: flex;
-
             justify-content: space-between;
             align-items: flex-end;
-
             margin-bottom: 42px;
         }
 
@@ -293,57 +216,35 @@
 
         .properties-label {
             display: block;
-
             margin-bottom: 15px;
-
             color: #668f4b;
-
             font-size: 10px;
-
             font-weight: 600;
-
             letter-spacing: 1.5px;
-
             text-transform: uppercase;
         }
 
         .properties-title h2 {
-            font-size: clamp(
-                42px,
-                5vw,
-                68px
-            );
-
+            font-size: clamp(42px, 5vw, 68px);
             line-height: .95;
-
             letter-spacing: -3.5px;
-
             font-weight: 600;
         }
 
         .properties-title h2 span {
             color: #888;
-
             font-weight: 400;
         }
 
         .view-all {
             display: inline-flex;
-
             align-items: center;
-
             gap: 12px;
-
             color: #111;
-
             text-decoration: none;
-
             font-size: 11px;
-
             font-weight: 500;
-
             padding-bottom: 5px;
-
             border-bottom: 1px solid #111;
         }
 
@@ -351,138 +252,76 @@
             font-size: 15px;
         }
 
-
-        /* =====================================================
-           GRID DE PRODUTOS
-        ===================================================== */
-
+        /* ========== GRID DE PRODUTOS ========== */
         .property-grid {
             display: grid;
-
-            grid-template-columns:
-                repeat(3, 1fr);
-
+            grid-template-columns: repeat(3, 1fr);
             gap: 18px;
         }
 
-
-        /* =====================================================
-           CARD DO PRODUTO
-        ===================================================== */
-
+        /* ========== CARD DO PRODUTO ========== */
         .property {
             background: #fff;
-
             border-radius: 0;
-
             overflow: hidden;
-
             cursor: pointer;
-
-            transition:
-                transform .3s ease,
-                box-shadow .3s ease;
+            transition: transform .3s ease, box-shadow .3s ease;
         }
 
         .property:hover {
             transform: translateY(-6px);
-
-            box-shadow:
-                0 20px 50px rgba(0, 0, 0, .08);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, .08);
         }
-
-
-        /* =====================================================
-           IMAGEM DO PRODUTO
-        ===================================================== */
 
         .property-image {
             position: relative;
-
             width: 100%;
-
             height: 300px;
-
             overflow: hidden;
-
             border-radius: 0;
         }
 
         .property-image img {
             width: 100%;
             height: 100%;
-
             object-fit: cover;
-
             border-radius: 0;
-
-            transition:
-                transform .5s ease;
+            transition: transform .5s ease;
         }
 
         .property:hover .property-image img {
             transform: scale(1.05);
         }
 
-
-        /* =====================================================
-           BADGE
-        ===================================================== */
-
         .property-badge {
             position: absolute;
-
             top: 16px;
             left: 16px;
-
             padding: 8px 12px;
-
             border-radius: 0;
-
             background: rgba(255, 255, 255, .92);
-
             backdrop-filter: blur(10px);
-
             font-size: 9px;
-
             font-weight: 600;
-
             text-transform: uppercase;
-
             letter-spacing: .7px;
         }
 
-
-        /* =====================================================
-           FAVORITO
-        ===================================================== */
-
         .favorite {
             position: absolute;
-
             top: 15px;
             right: 15px;
-
             width: 36px;
             height: 36px;
-
             border: none;
-
             border-radius: 0;
-
             background: rgba(255, 255, 255, .92);
-
             backdrop-filter: blur(10px);
-
             display: flex;
-
             align-items: center;
             justify-content: center;
-
             font-size: 16px;
-
             cursor: pointer;
-
             transition: .2s ease;
         }
 
@@ -490,91 +329,59 @@
             transform: scale(1.08);
         }
 
-
-        /* =====================================================
-           INFORMAÇÕES
-        ===================================================== */
-
         .property-info {
             padding: 20px;
         }
 
         .property-info h3 {
             font-size: 17px;
-
             letter-spacing: -.5px;
-
             margin-bottom: 7px;
         }
 
         .property-location {
             color: #888;
-
             font-size: 10px;
-
             margin-bottom: 18px;
         }
 
         .property-bottom {
             display: flex;
-
             justify-content: space-between;
-
             align-items: flex-end;
         }
 
         .property-price {
             font-size: 18px;
-
             font-weight: 600;
-
             letter-spacing: -.7px;
         }
 
         .property-price small {
             font-size: 9px;
-
             color: #888;
-
             font-weight: 400;
         }
 
         .property-details {
             display: flex;
-
             gap: 12px;
-
             color: #777;
-
             font-size: 9px;
         }
-
-
-        /* =====================================================
-           BOTÃO DOS PRODUTOS
-        ===================================================== */
 
         .property-button {
             width: 34px;
             height: 34px;
-
             border: none;
-
             border-radius: 0;
-
             background: #111;
-
             color: #fff;
-
             display: flex;
-
             align-items: center;
             justify-content: center;
-
             font-size: 13px;
-
             cursor: pointer;
-
             transition: .25s ease;
         }
 
@@ -582,24 +389,15 @@
             transform: rotate(45deg);
         }
 
-
-        /* =====================================================
-           SEÇÃO ESCURA
-        ===================================================== */
-
+        /* ========== SEÇÃO ESCURA ========== */
         .more {
             min-height: 500px;
-
             padding: 120px 42px;
-
             background: #111;
-
             color: white;
-
             display: flex;
             align-items: center;
             justify-content: center;
-
             text-align: center;
         }
 
@@ -608,34 +406,20 @@
         }
 
         .more h2 {
-            font-size: clamp(
-                40px,
-                5vw,
-                70px
-            );
-
+            font-size: clamp(40px, 5vw, 70px);
             letter-spacing: -3px;
-
             line-height: 1;
         }
 
         .more p {
             margin-top: 25px;
-
             color: #aaa;
-
             font-size: 14px;
-
             line-height: 1.7;
         }
 
-
-        /* =====================================================
-           RESPONSIVO — TABLET
-        ===================================================== */
-
+        /* ========== RESPONSIVO — TABLET ========== */
         @media (max-width: 1000px) {
-
             header {
                 padding: 0 28px;
             }
@@ -647,9 +431,7 @@
 
             .visual {
                 width: calc(100% + 56px);
-
                 margin-left: -28px;
-
                 height: 450px;
             }
 
@@ -659,20 +441,12 @@
             }
 
             .property-grid {
-                grid-template-columns:
-                    repeat(2, 1fr);
+                grid-template-columns: repeat(2, 1fr);
             }
-
         }
 
-
-        /* =====================================================
-           RESPONSIVO — MOBILE
-        ===================================================== */
-
+        /* ========== RESPONSIVO — MOBILE ========== */
         @media (max-width: 780px) {
-
-            /* HEADER */
             header {
                 height: auto;
                 flex-wrap: wrap;
@@ -682,7 +456,6 @@
                 border-bottom: 1px solid #e0e0d8;
             }
 
-            /* Logo oculto no mobile */
             .logo {
                 display: none !important;
             }
@@ -691,12 +464,10 @@
                 display: none;
             }
 
-            /* Botão Explorar coleção removido no mobile */
             .header-button {
                 display: none !important;
             }
 
-            /* Wrapper da barra de pesquisa com ícones ao lado (FORA) */
             .search-mobile-wrapper {
                 display: flex !important;
                 width: 100%;
@@ -705,7 +476,6 @@
                 margin-top: 4px;
             }
 
-            /* Perfil redondo - FORA da barra */
             .profile-icon {
                 width: 36px;
                 height: 36px;
@@ -727,7 +497,6 @@
                 background: #d4d4cc;
             }
 
-            /* Sino de notificação - FORA da barra */
             .notification-icon {
                 width: 36px;
                 height: 36px;
@@ -745,13 +514,12 @@
                 color: #668f4b;
             }
 
-            /* Barra de pesquisa (sem ícones dentro) */
             .search-mobile {
                 flex: 1;
                 background: #fff;
                 border-radius: 4px;
                 overflow: hidden;
-                box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+                box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
                 border: 1px solid #e0e0d8;
                 align-items: center;
                 display: flex;
@@ -784,7 +552,6 @@
                 color: #668f4b;
             }
 
-            /* NAVEGAÇÃO MOBILE - com "Tudo" fixo e scroll */
             .nav-mobile {
                 display: flex !important;
                 width: 100%;
@@ -841,7 +608,6 @@
                 color: #668f4b;
             }
 
-            /* HERO */
             .hero {
                 min-height: auto;
                 padding: 0;
@@ -880,7 +646,6 @@
                 display: none;
             }
 
-            /* Dots do slide - mobile */
             .slide-dots {
                 display: flex !important;
                 position: absolute;
@@ -896,10 +661,10 @@
                 width: 8px;
                 height: 8px;
                 border-radius: 50%;
-                background: rgba(255,255,255,0.6);
+                background: rgba(255, 255, 255, 0.6);
                 cursor: pointer;
                 transition: all 0.3s ease;
-                border: 1px solid rgba(255,255,255,0.2);
+                border: 1px solid rgba(255, 255, 255, 0.2);
             }
 
             .slide-dots span.active {
@@ -909,7 +674,6 @@
                 border-color: #668f4b;
             }
 
-            /* BADGES EM CARROSSEL - sem setas, apenas scroll */
             .badge-section {
                 display: flex !important;
                 padding: 8px 12px;
@@ -947,20 +711,24 @@
                 min-width: 80px;
             }
 
+            /* ---- CATEGORIAS CIRCULARES (BOLA) ---- */
             .badge {
                 background: #fff;
-                border-radius: 12px;
-                box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+                border-radius: 50% !important;
+                /* circular perfeito */
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
                 border: 1px solid #e8e8e0;
                 width: 70px;
                 height: 70px;
                 display: flex;
                 align-items: center;
                 justify-content: center;
+                overflow: hidden;
             }
 
             .badge-icon {
                 font-size: 32px;
+                line-height: 1;
             }
 
             .badge-label {
@@ -971,7 +739,6 @@
                 line-height: 1.2;
             }
 
-            /* IMÓVEIS - grid normal com altura aumentada */
             .properties {
                 padding: 40px 16px 60px;
             }
@@ -1057,13 +824,7 @@
             }
         }
 
-
-        /* =====================================================
-           CELULAR PEQUENO
-        ===================================================== */
-
         @media (max-width: 480px) {
-
             .visual {
                 height: 160px;
             }
@@ -1169,11 +930,7 @@
             }
         }
 
-
-        /* =====================================================
-           GARANTIA FINAL — ZERO ARREDONDAMENTO
-        ===================================================== */
-
+        /* ========== GARANTIA DE ZERO ARREDONDAMENTO (exceto mobile circular) ========== */
         .header-button,
         .primary-button,
         .card,
@@ -1197,14 +954,11 @@
         }
 
         @media (max-width: 780px) {
+
             .search-mobile,
             .search-mobile input,
             .search-mobile button {
                 border-radius: 4px !important;
-            }
-
-            .badge {
-                border-radius: 12px !important;
             }
 
             .profile-icon {
@@ -1220,950 +974,405 @@
             }
         }
 
-    
-/* ============================================================
-   DRIPPANDO — REFINAMENTO VISUAL DOS CARDS
-   Categorias circulares + produtos mais altos e arredondados.
-   Não altera a lógica/JS nem a estrutura do mobile.
-   ============================================================ */
+        /* ========== DRIPPANDO — REFINAMENTO ========== */
+        .badge-icon {
+            width: 82px !important;
+            height: 82px !important;
+            min-width: 82px;
+            border-radius: 50% !important;
+            display: flex !important;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            margin: 0 auto 10px;
+            font-size: 30px;
+            aspect-ratio: 1/1;
+        }
 
-/* Categorias: círculo perfeito */
-.badge-icon {
-    width: 82px !important;
-    height: 82px !important;
-    min-width: 82px;
-    border-radius: 50% !important;
-    display: flex !important;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-    margin: 0 auto 10px;
-    font-size: 30px;
-    aspect-ratio: 1 / 1;
-}
+        .category img,
+        .categories img,
+        .category-item img,
+        .badge img {
+            border-radius: 50% !important;
+        }
 
-/* Se o container da categoria tiver imagem, ela também fica redonda */
-.category img,
-.categories img,
-.category-item img,
-.badge img {
-    border-radius: 50% !important;
-}
+        .category,
+        .category-item,
+        .badge {
+            text-align: center;
+        }
 
-/* Alinhamento elegante do bloco da categoria */
-.category,
-.category-item,
-.badge {
-    text-align: center;
-}
+        .property {
+            border-radius: 24px !important;
+            overflow: hidden !important;
+        }
 
-/* Produtos: cards mais altos e com cantos premium */
-.property {
-    border-radius: 24px !important;
-    overflow: hidden !important;
-}
+        .property-image {
+            height: 390px !important;
+            min-height: 390px !important;
+            border-radius: 24px 24px 0 0 !important;
+            overflow: hidden !important;
+        }
 
-/* Área visual do produto mais vertical */
-.property-image {
-    height: 390px !important;
-    min-height: 390px !important;
-    border-radius: 24px 24px 0 0 !important;
-    overflow: hidden !important;
-}
+        .property-image img {
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: cover !important;
+        }
 
-/* Imagem preenche o novo formato sem deformar */
-.property-image img {
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover !important;
-}
+        .property-info {
+            border-radius: 0 0 24px 24px !important;
+        }
 
-/* Mantém o restante do card com acabamento arredondado */
-.property-info {
-    border-radius: 0 0 24px 24px !important;
-}
+        .property-image .favorite {
+            border-radius: 50% !important;
+        }
 
-/* Botão/favorito respeita o acabamento */
-.property-image .favorite {
-    border-radius: 50% !important;
-}
+        @media (min-width: 981px) {
+            .property-image {
+                height: 430px !important;
+                min-height: 430px !important;
+            }
+        }
 
-/* Desktop: um pouco mais alto para dar sensação editorial */
-@media (min-width: 981px) {
-    .property-image {
-        height: 430px !important;
-        min-height: 430px !important;
-    }
-}
+        @media (min-width: 781px) and (max-width: 980px) {
+            .property-image {
+                height: 390px !important;
+                min-height: 390px !important;
+            }
+        }
 
-/* Tablet */
-@media (min-width: 781px) and (max-width: 980px) {
-    .property-image {
-        height: 390px !important;
-        min-height: 390px !important;
-    }
-}
+        @media (max-width: 780px) {
+            .badge-icon {
+                width: 72px !important;
+                height: 72px !important;
+                min-width: 72px;
+            }
 
-/* Mobile: preserva a linguagem atual, apenas deixa o card
-   mais alto e arredondado, sem alterar o layout/JS existente. */
-@media (max-width: 780px) {
-    .badge-icon {
-        width: 72px !important;
-        height: 72px !important;
-        min-width: 72px;
-    }
+            .property {
+                border-radius: 20px !important;
+            }
 
-    .property {
-        border-radius: 20px !important;
-    }
+            .property-image {
+                height: 330px !important;
+                min-height: 330px !important;
+                border-radius: 20px 20px 0 0 !important;
+            }
 
-    .property-image {
-        height: 330px !important;
-        min-height: 330px !important;
-        border-radius: 20px 20px 0 0 !important;
-    }
-
-    .property-info {
-        border-radius: 0 0 20px 20px !important;
-    }
-}
-
-</style>
+            .property-info {
+                border-radius: 0 0 20px 20px !important;
+            }
+        }
+    </style>
 </head>
-
 
 <body>
 
-
-    <!-- =====================================================
-         HEADER
-    ===================================================== -->
-
+    <!-- ========== HEADER ========== -->
     <header>
-
-        <div class="logo">
-            Drippando
-        </div>
-
+        <div class="logo">Drippando</div>
         <nav class="nav">
             <a href="#imoveis">Coleção</a>
             <a href="#hospedagem">Marcas</a>
             <a href="#como-funciona">Sobre a Drippando</a>
         </nav>
+        <button class="header-button" onclick="irParaColecao()">Explorar coleção</button>
 
-        <button
-            class="header-button"
-            onclick="irParaColecao()"
-        >
-            Explorar coleção
-        </button>
-
-        <!-- BARRA DE PESQUISA MOBILE com ícones AO LADO (FORA) -->
         <div class="search-mobile-wrapper" style="display:none;">
-            <!-- Ícone de perfil (redondo, fora da barra) -->
-            <div class="profile-icon">
-                <span>👤</span>
-            </div>
-
-            <!-- Barra de pesquisa -->
+            <div class="profile-icon"><span>👤</span></div>
             <div class="search-mobile">
                 <div class="search-input-wrapper">
-                    <input type="text" placeholder="Buscar roupas, sapatos e marcas...">
+                    <input type="text" placeholder="Buscar roupas, sapatos e marcas..." />
                     <button>🔍</button>
                 </div>
             </div>
-
-            <!-- Ícone de sino (fora da barra) -->
-            <div class="notification-icon">
-                <span>🔔</span>
-            </div>
+            <div class="notification-icon"><span>🔔</span></div>
         </div>
-
     </header>
 
-
-    <!-- NAVEGAÇÃO MOBILE - com "Tudo" fixo e scroll -->
+    <!-- NAV MOBILE -->
     <div class="nav-mobile" style="display:none;">
         <span class="nav-fixed">Drippando</span>
         <div class="nav-scroll">
-            <a href="#" class="active">Tudo</a>
-            <a href="#">Roupas</a>
-            <a href="#">Sapatos</a>
-            <a href="#">Bolsas</a>
-            <a href="#">Acessórios</a>
-            <a href="#">Streetwear</a>
-            <a href="#">Luxo</a>
+            <a href="#" class="active">Tudo</a><a href="#">Roupas</a><a href="#">Sapatos</a>
+            <a href="#">Bolsas</a><a href="#">Acessórios</a><a href="#">Streetwear</a><a href="#">Luxo</a>
         </div>
     </div>
 
-
-    <!-- =====================================================
-         HERO
-    ===================================================== -->
-
+    <!-- ========== HERO ========== -->
     <main class="hero">
-
-
         <div class="visual">
-
-            <span class="dot dot-1"></span>
-            <span class="dot dot-2"></span>
-            <span class="dot dot-3"></span>
-
-                        <img
-                class="house-image active"
+            <span class="dot dot-1"></span><span class="dot dot-2"></span><span class="dot dot-3"></span>
+            <img class="house-image active"
                 src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=90"
-                alt="Coleção de moda de luxo"
-            >
-            <img
-                class="house-image"
+                alt="Coleção de moda de luxo" />
+            <img class="house-image"
                 src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1600&q=90"
-                alt="Roupas premium"
-            >
-            <img
-                class="house-image"
+                alt="Roupas premium" />
+            <img class="house-image"
                 src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=90"
-                alt="Moda contemporânea"
-            >
-
-            <div class="slide-dots">
-                <span class="active"></span>
-                <span></span>
-                <span></span>
-            </div>
-
+                alt="Moda contemporânea" />
+            <div class="slide-dots"><span class="active"></span><span></span><span></span></div>
         </div>
 
-
-        <!-- BADGES EM CARROSSEL (mobile) com scroll (sem setas) -->
+        <!-- BADGES CIRCULARES (mobile) -->
         <div class="badge-section" style="display:none;">
             <div class="badge-carousel">
                 <div class="badge-track">
                     <div class="badge-wrapper">
-                        <div class="badge">
-                            <span class="badge-icon">👕</span>
-                        </div>
+                        <div class="badge"><span class="badge-icon">👕</span></div>
                         <div class="badge-label">Roupas</div>
                     </div>
-
                     <div class="badge-wrapper">
-                        <div class="badge">
-                            <span class="badge-icon">👟</span>
-                        </div>
+                        <div class="badge"><span class="badge-icon">👟</span></div>
                         <div class="badge-label">Sapatos</div>
                     </div>
-
                     <div class="badge-wrapper">
-                        <div class="badge">
-                            <span class="badge-icon">👜</span>
-                        </div>
+                        <div class="badge"><span class="badge-icon">👜</span></div>
                         <div class="badge-label">Bolsas</div>
                     </div>
-
                     <div class="badge-wrapper">
-                        <div class="badge">
-                            <span class="badge-icon">🕶️</span>
-                        </div>
+                        <div class="badge"><span class="badge-icon">🕶️</span></div>
                         <div class="badge-label">Acessórios</div>
                     </div>
-
                     <div class="badge-wrapper">
-                        <div class="badge">
-                            <span class="badge-icon">✨</span>
-                        </div>
+                        <div class="badge"><span class="badge-icon">✨</span></div>
                         <div class="badge-label">Streetwear</div>
                     </div>
-
                     <div class="badge-wrapper">
-                        <div class="badge">
-                            <span class="badge-icon">💎</span>
-                        </div>
+                        <div class="badge"><span class="badge-icon">💎</span></div>
                         <div class="badge-label">Luxo</div>
                     </div>
                 </div>
             </div>
         </div>
-
     </main>
 
-
-
-    <!-- =====================================================
-         SEÇÃO DE PRODUTOS
-    ===================================================== -->
-
-    <section
-        class="properties"
-        id="imoveis"
-    >
-
+    <!-- ========== SEÇÃO DE PRODUTOS ========== -->
+    <section class="properties" id="imoveis">
         <div class="properties-header">
-
-
             <div class="properties-title">
-
-                <span class="properties-label">
-                    Drippando
-                </span>
-
-                <h2>
-                    Vista o seu estilo
-                    <span>sem abrir mão do luxo.</span>
-                </h2>
-
+                <span class="properties-label">Drippando</span>
+                <h2>Vista o seu estilo <span>sem abrir mão do luxo.</span></h2>
             </div>
-
-
-            <a
-                href="#"
-                class="view-all"
-            >
-                Ver toda a coleção
-
-                <span>
-                    ↗
-                </span>
-            </a>
-
+            <a href="#" class="view-all">Ver toda a coleção <span>↗</span></a>
         </div>
-
-
-
-        <!-- =================================================
-             GRID DE PRODUTOS (normal, sem scroll)
-        ================================================= -->
 
         <div class="property-grid">
-
-
-            <!-- IMÓVEL 1 -->
-
+            <!-- Produto 1 -->
             <article class="property">
-
                 <div class="property-image">
-                    <img
-                        src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1200&q=90"
-                        alt="Jaqueta de couro premium"
-                    >
-
-                    <span class="property-badge">
-                        Destaque
-                    </span>
-
-                    <button
-                        class="favorite"
-                        aria-label="Favoritar produto"
-                    >
-                        ♡
-                    </button>
+                    <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1200&q=90"
+                        alt="Jaqueta de couro premium" />
+                    <span class="property-badge">Destaque</span>
+                    <button class="favorite" aria-label="Favoritar produto">♡</button>
                 </div>
-
                 <div class="property-info">
-                    <h3>
-                        Jaqueta de Couro Signature
-                    </h3>
-
-                    <div class="property-location">
-                        Gucci • Coleção premium
-                    </div>
-
+                    <h3>Jaqueta de Couro Signature</h3>
+                    <div class="property-location">Gucci • Coleção premium</div>
                     <div class="property-bottom">
                         <div>
-                            <div class="property-price">
-                                R$ 8.490,00
-                            </div>
-
-                            <div class="property-details">
-                                Couro legítimo • Edição premium
-                            </div>
+                            <div class="property-price">R$ 8.490,00</div>
+                            <div class="property-details">Couro legítimo • Edição premium</div>
                         </div>
-
-                        <button class="property-button" aria-label="Ver produto">
-                            ↗
-                        </button>
+                        <button class="property-button" aria-label="Ver produto">↗</button>
                     </div>
                 </div>
-
             </article>
-
-
-
-            <!-- IMÓVEL 2 -->
-
+            <!-- Produto 2 -->
             <article class="property">
-
                 <div class="property-image">
-                    <img
-                        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=90"
-                        alt="Tênis de luxo"
-                    >
-
-                    <span class="property-badge">
-                        Sneakers
-                    </span>
-
-                    <button
-                        class="favorite"
-                        aria-label="Favoritar produto"
-                    >
-                        ♡
-                    </button>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=90"
+                        alt="Tênis de luxo" />
+                    <span class="property-badge">Sneakers</span>
+                    <button class="favorite" aria-label="Favoritar produto">♡</button>
                 </div>
-
                 <div class="property-info">
-                    <h3>
-                        Sneaker Runner Lux
-                    </h3>
-
-                    <div class="property-location">
-                        Balenciaga • Seleção exclusiva
-                    </div>
-
+                    <h3>Sneaker Runner Lux</h3>
+                    <div class="property-location">Balenciaga • Seleção exclusiva</div>
                     <div class="property-bottom">
                         <div>
-                            <div class="property-price">
-                                R$ 6.990,00
-                            </div>
-
-                            <div class="property-details">
-                                Tamanho 35–44 • Original
-                            </div>
+                            <div class="property-price">R$ 6.990,00</div>
+                            <div class="property-details">Tamanho 35–44 • Original</div>
                         </div>
-
-                        <button class="property-button" aria-label="Ver produto">
-                            ↗
-                        </button>
+                        <button class="property-button" aria-label="Ver produto">↗</button>
                     </div>
                 </div>
-
             </article>
-
-
-
-            <!-- IMÓVEL 3 -->
-
+            <!-- Produto 3 -->
             <article class="property">
-
                 <div class="property-image">
-                    <img
-                        src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1200&q=90"
-                        alt="Bolsa de luxo"
-                    >
-
-                    <span class="property-badge">
-                        Luxo
-                    </span>
-
-                    <button
-                        class="favorite"
-                        aria-label="Favoritar produto"
-                    >
-                        ♡
-                    </button>
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1200&q=90"
+                        alt="Bolsa de luxo" />
+                    <span class="property-badge">Luxo</span>
+                    <button class="favorite" aria-label="Favoritar produto">♡</button>
                 </div>
-
                 <div class="property-info">
-                    <h3>
-                        Bolsa Milano Icon
-                    </h3>
-
-                    <div class="property-location">
-                        Prada • Linha feminina
-                    </div>
-
+                    <h3>Bolsa Milano Icon</h3>
+                    <div class="property-location">Prada • Linha feminina</div>
                     <div class="property-bottom">
                         <div>
-                            <div class="property-price">
-                                R$ 12.800,00
-                            </div>
-
-                            <div class="property-details">
-                                Couro italiano • Acabamento premium
-                            </div>
+                            <div class="property-price">R$ 12.800,00</div>
+                            <div class="property-details">Couro italiano • Acabamento premium</div>
                         </div>
-
-                        <button class="property-button" aria-label="Ver produto">
-                            ↗
-                        </button>
+                        <button class="property-button" aria-label="Ver produto">↗</button>
                     </div>
                 </div>
-
             </article>
-
-
-
-            <!-- IMÓVEL 4 -->
-
+            <!-- Produto 4 -->
             <article class="property">
-
                 <div class="property-image">
-                    <img
-                        src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1200&q=90"
-                        alt="Jaqueta de grife"
-                    >
-
-                    <span class="property-badge">
-                        Exclusivo
-                    </span>
-
-                    <button
-                        class="favorite"
-                        aria-label="Favoritar produto"
-                    >
-                        ♡
-                    </button>
+                    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1200&q=90"
+                        alt="Jaqueta de grife" />
+                    <span class="property-badge">Exclusivo</span>
+                    <button class="favorite" aria-label="Favoritar produto">♡</button>
                 </div>
-
                 <div class="property-info">
-                    <h3>
-                        Leather Jacket Paris
-                    </h3>
-
-                    <div class="property-location">
-                        Louis Vuitton • Edição limitada
-                    </div>
-
+                    <h3>Leather Jacket Paris</h3>
+                    <div class="property-location">Louis Vuitton • Edição limitada</div>
                     <div class="property-bottom">
                         <div>
-                            <div class="property-price">
-                                R$ 10.990,00
-                            </div>
-
-                            <div class="property-details">
-                                Corte premium • Coleção atual
-                            </div>
+                            <div class="property-price">R$ 10.990,00</div>
+                            <div class="property-details">Corte premium • Coleção atual</div>
                         </div>
-
-                        <button class="property-button" aria-label="Ver produto">
-                            ↗
-                        </button>
+                        <button class="property-button" aria-label="Ver produto">↗</button>
                     </div>
                 </div>
-
             </article>
-
-
-
-            <!-- IMÓVEL 5 -->
-
+            <!-- Produto 5 -->
             <article class="property">
-
                 <div class="property-image">
-                    <img
-                        src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=90"
-                        alt="Look de alta moda"
-                    >
-
-                    <span class="property-badge">
-                        Novo
-                    </span>
-
-                    <button
-                        class="favorite"
-                        aria-label="Favoritar produto"
-                    >
-                        ♡
-                    </button>
+                    <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=90"
+                        alt="Look de alta moda" />
+                    <span class="property-badge">Novo</span>
+                    <button class="favorite" aria-label="Favoritar produto">♡</button>
                 </div>
-
                 <div class="property-info">
-                    <h3>
-                        Silk Atelier Dress
-                    </h3>
-
-                    <div class="property-location">
-                        Dior • Alta moda
-                    </div>
-
+                    <h3>Silk Atelier Dress</h3>
+                    <div class="property-location">Dior • Alta moda</div>
                     <div class="property-bottom">
                         <div>
-                            <div class="property-price">
-                                R$ 14.500,00
-                            </div>
-
-                            <div class="property-details">
-                                Seda premium • Modelagem exclusiva
-                            </div>
+                            <div class="property-price">R$ 14.500,00</div>
+                            <div class="property-details">Seda premium • Modelagem exclusiva</div>
                         </div>
-
-                        <button class="property-button" aria-label="Ver produto">
-                            ↗
-                        </button>
+                        <button class="property-button" aria-label="Ver produto">↗</button>
                     </div>
                 </div>
-
             </article>
-
-
-
-            <!-- IMÓVEL 6 -->
-
+            <!-- Produto 6 -->
             <article class="property">
-
                 <div class="property-image">
-                    <img
-                        src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1200&q=90"
-                        alt="Bolsa premium"
-                    >
-
-                    <span class="property-badge">
-                        Best seller
-                    </span>
-
-                    <button
-                        class="favorite"
-                        aria-label="Favoritar produto"
-                    >
-                        ♡
-                    </button>
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1200&q=90"
+                        alt="Bolsa premium" />
+                    <span class="property-badge">Best seller</span>
+                    <button class="favorite" aria-label="Favoritar produto">♡</button>
                 </div>
-
                 <div class="property-info">
-                    <h3>
-                        London Leather Bag
-                    </h3>
-
-                    <div class="property-location">
-                        Burberry • Coleção signature
-                    </div>
-
+                    <h3>London Leather Bag</h3>
+                    <div class="property-location">Burberry • Coleção signature</div>
                     <div class="property-bottom">
                         <div>
-                            <div class="property-price">
-                                R$ 7.890,00
-                            </div>
-
-                            <div class="property-details">
-                                Couro premium • Edição especial
-                            </div>
+                            <div class="property-price">R$ 7.890,00</div>
+                            <div class="property-details">Couro premium • Edição especial</div>
                         </div>
-
-                        <button class="property-button" aria-label="Ver produto">
-                            ↗
-                        </button>
+                        <button class="property-button" aria-label="Ver produto">↗</button>
                     </div>
                 </div>
-
             </article>
-
-
         </div>
-
     </section>
 
-    <!-- =====================================================
-         SEÇÃO FINAL
-    ===================================================== -->
-
-    <section
-        class="more"
-        id="como-funciona"
-    >
-
+    <!-- ========== SEÇÃO FINAL ========== -->
+    <section class="more" id="como-funciona">
         <div class="more-content">
-
-            <h2>
-                Seu estilo.
-                Sua assinatura.
-            </h2>
-
-            <p>
-                Pesquise produtos, encontre marcas,
-                conheça acessórios e descubra novas
-                possibilidades através do Drippando.
-            </p>
-
+            <h2>Seu estilo. Sua assinatura.</h2>
+            <p>Pesquise produtos, encontre marcas, conheça acessórios e descubra novas possibilidades através do
+                Drippando.</p>
         </div>
-
     </section>
 
-
-
-    <!-- =====================================================
-         JAVASCRIPT
-    ===================================================== -->
-
+    <!-- ========== JAVASCRIPT ========== -->
     <script>
-
-        /* =====================================================
-           MOSTRAR ELEMENTOS APENAS NO MOBILE
-        ===================================================== */
-
+        // Mostrar elementos mobile
         function toggleMobileElements() {
             const isMobile = window.innerWidth <= 780;
-
-            const elements = [
-                '.search-mobile-wrapper',
-                '.nav-mobile',
-                '.badge-section'
-            ];
-
-            elements.forEach(selector => {
-                const el = document.querySelector(selector);
-                if (el) {
-                    el.style.display = isMobile ? 'flex' : 'none';
-                }
-            });
+            document.querySelector('.search-mobile-wrapper').style.display = isMobile ? 'flex' : 'none';
+            document.querySelector('.nav-mobile').style.display = isMobile ? 'flex' : 'none';
+            document.querySelector('.badge-section').style.display = isMobile ? 'flex' : 'none';
         }
-
         window.addEventListener('load', toggleMobileElements);
         window.addEventListener('resize', toggleMobileElements);
 
-
-        /* =====================================================
-           IR PARA COLEÇÃO
-        ===================================================== */
-
         function irParaColecao() {
-
-            const section =
-                document.getElementById("imoveis");
-
-            if (section) {
-
-                section.scrollIntoView({
-                    behavior: "smooth"
-                });
-
-            }
-
+            document.getElementById("imoveis").scrollIntoView({ behavior: "smooth" });
         }
 
-
-        /* =====================================================
-           MOVIMENTO SUAVE DA IMAGEM HERO (desktop)
-        ===================================================== */
-
-        const images = document.querySelectorAll('.house-image');
-
-        if (window.innerWidth > 780) {
-            window.addEventListener(
-                "mousemove",
-                function(event) {
-
-                    if (window.innerWidth < 780) {
-                        return;
-                    }
-
-                    const x =
-                        (event.clientX /
-                        window.innerWidth - .5) * 4;
-
-                    const y =
-                        (event.clientY /
-                        window.innerHeight - .5) * 3;
-
-                    images.forEach(img => {
-                        img.style.transform =
-                            `translate3d(${x}px, ${y}px, 0)`;
-                    });
-
-                }
-            );
-        }
-
-
-        /* =====================================================
-           FAVORITOS
-        ===================================================== */
-
-        document
-            .querySelectorAll(".favorite")
-            .forEach(function(button) {
-
-                button.addEventListener(
-                    "click",
-                    function(event) {
-
-                        event.stopPropagation();
-
-                        if (
-                            button.textContent.trim()
-                            === "♡"
-                        ) {
-
-                            button.textContent = "♥";
-
-                        } else {
-
-                            button.textContent = "♡";
-
-                        }
-
-                    }
-                );
-
+        // Favoritos
+        document.querySelectorAll(".favorite").forEach(function (btn) {
+            btn.addEventListener("click", function (e) {
+                e.stopPropagation();
+                btn.textContent = btn.textContent.trim() === "♡" ? "♥" : "♡";
             });
+        });
 
-
-        /* =====================================================
-           CLIQUE NOS IMÓVEIS
-        ===================================================== */
-
-        document
-            .querySelectorAll(".property")
-            .forEach(function(property) {
-
-                property.addEventListener(
-                    "click",
-                    function() {
-
-                        console.log(
-                            "Produto selecionado"
-                        );
-
-                    }
-                );
-
-            });
-
-
-        /* =====================================================
-           SWIPE NO SLIDE (mobile)
-        ===================================================== */
-
+        // Slide swipe (mobile + desktop)
         let currentSlide = 0;
-        const totalSlides = 3;
-        let touchStartX = 0;
-        let touchEndX = 0;
-        let isDragging = false;
-
+        const images = document.querySelectorAll('.visual .house-image');
+        const dots = document.querySelectorAll('.slide-dots span');
+        let touchStartX = 0, touchEndX = 0, isDragging = false;
         const visual = document.querySelector('.visual');
 
-        if (visual) {
-            // Touch events para mobile
-            visual.addEventListener('touchstart', function(e) {
-                touchStartX = e.touches[0].clientX;
-                isDragging = true;
-            }, { passive: true });
-
-            visual.addEventListener('touchmove', function(e) {
-                if (!isDragging) return;
-            }, { passive: true });
-
-            visual.addEventListener('touchend', function(e) {
-                if (!isDragging) return;
-                isDragging = false;
-
-                touchEndX = e.changedTouches[0].clientX;
-                const diff = touchStartX - touchEndX;
-
-                if (Math.abs(diff) > 50) {
-                    if (diff > 0) {
-                        moveSlide(1);
-                    } else {
-                        moveSlide(-1);
-                    }
-                }
-            }, { passive: true });
-
-            // Mouse events para desktop com arraste
-            let mouseStartX = 0;
-            let isMouseDown = false;
-
-            visual.addEventListener('mousedown', function(e) {
-                mouseStartX = e.clientX;
-                isMouseDown = true;
-                e.preventDefault();
-            });
-
-            visual.addEventListener('mouseup', function(e) {
-                if (!isMouseDown) return;
-                isMouseDown = false;
-
-                const mouseEndX = e.clientX;
-                const diff = mouseStartX - mouseEndX;
-
-                if (Math.abs(diff) > 50) {
-                    if (diff > 0) {
-                        moveSlide(1);
-                    } else {
-                        moveSlide(-1);
-                    }
-                }
-            });
-
-            visual.addEventListener('mouseleave', function() {
-                isMouseDown = false;
-            });
-        }
-
-        // Função para mover o slide
         function moveSlide(direction) {
-            const images = document.querySelectorAll('.visual .house-image');
-            const dots = document.querySelectorAll('.slide-dots span');
-
-            if (images.length === 0) return;
-
-            // Remove active de todos
             images.forEach(img => img.classList.remove('active'));
-            dots.forEach(dot => dot.classList.remove('active'));
-
-            // Calcula o novo índice
+            dots.forEach(d => d.classList.remove('active'));
             currentSlide = (currentSlide + direction + images.length) % images.length;
-
-            // Adiciona active ao novo slide
             images[currentSlide].classList.add('active');
             dots[currentSlide].classList.add('active');
         }
 
-        // Click nos dots para ir para um slide específico
-        document.querySelectorAll('.slide-dots span').forEach((dot, index) => {
-            dot.addEventListener('click', function(e) {
+        if (visual) {
+            visual.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; isDragging = true; }, { passive: true });
+            visual.addEventListener('touchend', e => {
+                if (!isDragging) return;
+                isDragging = false;
+                touchEndX = e.changedTouches[0].clientX;
+                const diff = touchStartX - touchEndX;
+                if (Math.abs(diff) > 50) moveSlide(diff > 0 ? 1 : -1);
+            }, { passive: true });
+
+            let mouseStartX = 0, isMouseDown = false;
+            visual.addEventListener('mousedown', e => { mouseStartX = e.clientX; isMouseDown = true; e.preventDefault(); });
+            visual.addEventListener('mouseup', e => {
+                if (!isMouseDown) return;
+                isMouseDown = false;
+                const diff = mouseStartX - e.clientX;
+                if (Math.abs(diff) > 50) moveSlide(diff > 0 ? 1 : -1);
+            });
+            visual.addEventListener('mouseleave', () => { isMouseDown = false; });
+        }
+
+        dots.forEach((dot, i) => {
+            dot.addEventListener('click', e => {
                 e.stopPropagation();
-                const images = document.querySelectorAll('.visual .house-image');
-                const dots = document.querySelectorAll('.slide-dots span');
-
-                if (images.length === 0 || index >= images.length) return;
-
-                // Remove active de todos
                 images.forEach(img => img.classList.remove('active'));
                 dots.forEach(d => d.classList.remove('active'));
-
-                // Adiciona active ao slide selecionado
-                currentSlide = index;
+                currentSlide = i;
                 images[currentSlide].classList.add('active');
                 dots[currentSlide].classList.add('active');
             });
         });
 
-        // Auto slide (a cada 5 segundos)
-        let autoSlide = setInterval(() => {
-            if (window.innerWidth <= 780) {
-                moveSlide(1);
-            }
-        }, 5000);
+        // Auto slide (mobile)
+        let autoSlide = setInterval(() => { if (window.innerWidth <= 780) moveSlide(1); }, 5000);
+        visual?.addEventListener('touchstart', () => clearInterval(autoSlide));
 
-        // Parar auto slide quando o usuário interagir
-        document.querySelector('.visual')?.addEventListener('touchstart', function() {
-            clearInterval(autoSlide);
-        });
-
-        // Inicializar os slides
-        function initSlides() {
-            const images = document.querySelectorAll('.visual .house-image');
-            const dots = document.querySelectorAll('.slide-dots span');
-
-            if (images.length === 0) return;
-
-            // Mostrar apenas o primeiro slide
-            images.forEach((img, i) => {
-                img.classList.toggle('active', i === 0);
-            });
-
-            dots.forEach((dot, i) => {
-                dot.classList.toggle('active', i === 0);
-            });
-        }
-
-        // Inicializar quando carregar
-        window.addEventListener('load', function() {
-            initSlides();
+        // Inicializar
+        window.addEventListener('load', function () {
+            images.forEach((img, i) => img.classList.toggle('active', i === 0));
+            dots.forEach((d, i) => d.classList.toggle('active', i === 0));
             toggleMobileElements();
         });
-
     </script>
-
-
 </body>
+
 </html>
